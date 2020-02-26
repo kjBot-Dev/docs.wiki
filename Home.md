@@ -14,3 +14,12 @@ kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发
 - Destiny 2
   - 根据ID查询数据库信息
   - 周报
+
+## 基本用法
+
+```
+命令名 [参数1] [参数2...]
+[多数情况下参数换行也可接受]
+```
+
+在帮助文档中会给出可用的命令名与参数用法。
