@@ -1,0 +1,16 @@
+# kjBot [![kjBot Dev 群](https://pub.idqqimg.com/wpa/images/group.png)](https://jq.qq.com/?_wv=1027&k=5ZDksTi) [![开始与 kjBot 聊天](http://wpa.qq.com/pa?p=2:2839098896:41)](http://wpa.qq.com/msgrd?v=3&uin=2839098896&site=qq&menu=yes)
+
+kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发的多功能机器人
+
+## 主要功能
+
+- osu!
+  - 查询最新、最佳成绩
+  - 显示玩家信息
+  - 听歌
+- Pixiv（半付费）
+  - 搜图
+  - 给定ID返图（待完成）
+- Destiny 2
+  - 根据ID查询数据库信息
+  - 周报
