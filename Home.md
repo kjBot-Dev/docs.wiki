@@ -23,3 +23,16 @@ kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发
 ```
 
 如果某个参数需要空格但是是一体的，可以用 ***英文半角引号*** 包裹。在帮助文档中会给出对应功能可用的命令名与参数用法。
+
+## 感谢
+
+### 开源许可
+
+- [intervention/image](https://github.com/intervention/image) - MIT
+- [nelexa/zip (Ne-Lexa/php-zip)](https://github.com/Ne-Lexa/php-zip) - MIT
+- [kjBot-Dev/framework](https://github.com/kjBot-Dev/framework) - MIT
+- [kjBot-Modules/CoreModule](https://github.com/kjBot-Modules/CoreModule) - AGPL-3.0
+
+## 捐助
+
+![](https://user-images.githubusercontent.com/18349191/76498749-7204ed00-6478-11ea-9a7f-95c77d100790.jpg)
