@@ -2,6 +2,8 @@
 
 kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发的多功能机器人
 
+如果希望参与功能内测或提供一些建议，可付费加入 Dev 群（805348195），群成员可以每月申请免费 supporter 一个月。
+
 ## 主要功能
 
 - osu!
@@ -14,6 +16,9 @@ kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发
 - Destiny 2
   - 根据ID查询数据库信息
   - 周报
+- 群辅助
+  - 入群提醒
+  - 退群提醒
 
 ## 基本用法
 
