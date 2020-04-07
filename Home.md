@@ -2,7 +2,7 @@
 
 kjBot 是基于 [kjBot-Framework](https://github.com/kjBot-Dev/framework) 开发的多功能机器人
 
-如果希望参与功能内测或提供一些建议，可付费加入 Dev 群（805348195），群成员可以每月申请免费 supporter 一个月。
+如果希望参与功能内测或提供一些建议，可付费加入 Dev 群（805348195），群成员可以每月申请免费 supporter 一个月。supporter 用户可以提前试用某些开发中功能，并且签到奖励更多，可以使用更多次付费命令。
 
 ## 主要功能
 
